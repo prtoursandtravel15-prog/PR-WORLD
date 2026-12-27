@@ -1,0 +1,6 @@
+{
+  "name": "PR WORLD HOLIDAYS",
+  "description": "Every Journey Begins With A Story — Luxury domestic, international, pilgrimage, honeymoon, and fixed departure group tour packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
